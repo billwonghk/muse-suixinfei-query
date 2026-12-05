@@ -1,0 +1,5 @@
+name: "suixinfei_query"
+title: "随心飞航线查询"
+description: "为海航 PLUS（666/2666 元档）与华夏畅飞华夏（2699 元档）随心飞产品建一个选航司、选档位、选出发到达即出含/不含判定的查询工具，并按订单截图自身的退改规则排取消提醒。"
+category: "Travel and local plans"
+include_in_prompt: true
